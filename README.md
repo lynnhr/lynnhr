@@ -3,7 +3,6 @@
 ```javascript
 const lynn = {
   role: "Software Developer · Backend C#/.NET · AI",
-  basedIn: "Beirut, Lebanon",
   education: {
     degree: "B.Tech in Computer Science",
     institution: "Antonine University (2023 – 2026)",
